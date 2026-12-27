@@ -1,0 +1,43 @@
+{
+  "name": "magpie-dify-app",
+  "version": "0.1.0",
+  "description": "Native Magpie provider for Dify application Service APIs: text chat, streaming, and thinking content without a separate gateway or proxy port.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "dify"
+  ],
+  "homepage": "https://github.com/daodaoshao/magpie-dify-app#readme",
+  "bugs": {
+    "url": "https://github.com/daodaoshao/magpie-dify-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/daodaoshao/magpie-dify-app.git"
+  },
+  "author": "daodaoshao",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "magpie": {
+    "name": "Dify App",
+    "summary": {
+      "zh": "把 Dify 应用 Service API 原生接入 Magpie。文本聊天、流式回答、思考内容和token用量都在插件内转换，无需额外网关或监听端口。",
+      "en": "Use a Dify application Service API natively in Magpie. Text chat, streaming, thinking content, and token usage are adapted inside the plugin with no separate gateway or listening port."
+    }
+  }
+}
